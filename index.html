@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Koushik Tiffin Center</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+<header>
+<h1>Raghavendra Tiffin Center</h1>
+<p>Fresh South Indian Breakfast</p>
+</header>
+
+<!-- Bootstrap Home -->
+<div class="container text-center mt-4">
+<h2 class="text-warning">Welcome</h2>
+<p class="lead">Order your favourite breakfast online</p>
+</div>
+
+<div class="container">
+
+<h2 class="text-center mt-4">Menu</h2>
+
+<div class="menu">
+
+<div class="item">
+<h4>Idli</h4>
+<p>₹30</p>
+<input type="number" id="q1" value="1">
+<br><br>
+<button onclick="add('Idli',30,'q1')">Add</button></div>
+
+<div class="item">
+<h4>Dosa</h4>
+<p>₹40</p>
+<input type="number" id="q2" value="1">
+<br><br>
+<button onclick="add('Dosa',40,'q2')">Add</button></div>
+
+<div class="item">
+<h4>Puri</h4>
+<p>₹35</p>
+<input type="number" id="q3" value="1">
+<br><br>
+<button onclick="add('Puri',35,'q3')">Add</button></div>
+
+<div class="item">
+<h4>Vada</h4>
+<p>₹20</p>
+<input type="number" id="q4" value="1">
+<br><br>
+<button onclick="add('Vada',20,'q4')">Add</button></div>
+
+<div class="item">
+    <h4>Pongal</h4>
+    <p>₹55</p>
+    <input type="number" id="q6" value="1">
+    <br><br>
+    <button onclick="add('Pongal',55,'q6')">Add</button></div>
+
+<div class="item">
+    <h4>Chapathi</h4>
+    <p>₹50</p>
+    <input type="number" id="q7" value="1">
+    <br><br>
+    <button onclick="add('Chapathi',50,'q7')">Add</button></div>
+
+<div class="item">
+    <h4>Butter Dosa</h4>
+    <p>₹50</p>
+    <input type="number" id="q8" value="1">
+    <br><br>
+    <button onclick="add('Butter Dosa',50,'q8')">Add</button></div>
+
+<div class="item">
+    <h4>Masala Dosa</h4>
+    <p>₹30</p><input type="number" id="q9" value="1">
+    <br><br>
+    <button onclick="add('Masala Dosa',30,'q9')">Add</button></div>
+
+<div class="item">
+    <h4>Pizza Dosa</h4>
+    <p>₹110</p><input type="number" id="q10" value="1">
+    <br><br>
+    <button onclick="add('Pizza Dosa',110,'q10')">Add</button></div>
+
+<div class="item">
+    <h4>Onion Dosa</h4>
+    <p>₹35</p><input type="number" id="q11" value="1">
+    <br><br>
+    <button onclick="add('Onion Dosa',35,'q11')">Add</button></div>
+
+<div class="item">
+    <h4>Plain Dosa</h4>
+    <p>₹35</p>
+    <input type="number" id="q12" value="1">
+    <br><br>
+    <button onclick="add('Plain Dosa',35,'q12')">Add</button></div>
+
+<div class="item">
+    <h4>Milk</h4>
+    <p>₹10</p><input type="number" id="q13" value="1">
+    <br><br>
+    <button onclick="add('Milk',10,'q13')">Add</button></div>
+
+<div class="item">
+    <h4>Water Bottle</h4>
+    <p>₹20</p>
+    <input type="number" id="q14" value="1">
+    <br><br>
+    <button onclick="add('Water Bottle',20,'q14')">Add</button></div>
+
+<div class="item">
+    <h4>Tea</h4>
+    <p>₹10</p>
+    <input type="number" id="q15" value="1">
+    <br><br>
+    <button onclick="add('Tea',10,'q15')">Add</button></div>
+
+<div class="item">
+    <h4>Thumbs Up</h4>
+    <p>₹20</p>
+    <input type="number" id="q16" value="1">
+    <br><br>
+    <button onclick="add('Thumbs Up',20,'q16')">Add</button></div>
+
+<div class="item">
+    <h4>Coca Cola</h4>
+    <p>₹20</p>
+    <input type="number" id="q17" value="1">
+    <br><br>
+    <button onclick="add('Coca Cola',20,'q17')">Add</button></div>
+
+<div class="item">
+    <h4>Ginger Tea</h4>
+    <p>₹15</p>
+    <input type="number" id="q18" value="1">
+    <br><br><button onclick="add('Ginger Tea',15,'q18')">Add</button></div>
+
+</div>
+
+<div class="container mt-4">
+
+<h3>Cart</h3>
+<ul id="cart"></ul>
+<p>Total ₹ <span id="total">0</span></p>
+<button onclick="order()">Place Order</button>
+
+<h3 class="mt-4">Customer Details</h3>
+
+<form onsubmit="return validate()">
+
+<input type="text" id="name" class="form-control mb-2" placeholder="Name">
+<input type="number" id="phone" class="form-control mb-2" placeholder="Phone">
+
+<button class="btn btn-primary">Submit</button>
+
+</form>
+
+</div>
+
+<footer>
+<p>© 2026 Koushik Tiffin Center</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
